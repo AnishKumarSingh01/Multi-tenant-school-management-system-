@@ -1,0 +1,110 @@
+/* Exam Schedule Container */
+.manage-exams {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Form Styles */
+.manage-exams form {
+  background-color: #f9fafb;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Input and Select Styles */
+.manage-exams input[type="text"],
+.manage-exams input[type="number"],
+.manage-exams select,
+.manage-exams textarea,
+.manage-exams .react-datepicker-wrapper {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #111827;
+  background-color: #fff;
+}
+
+.manage-exams input[type="text"]:focus,
+.manage-exams input[type="number"]:focus,
+.manage-exams select:focus,
+.manage-exams textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Button Styles */
+.manage-exams button {
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.manage-exams button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Table Styles */
+.manage-exams table {
+  min-width: 100%;
+  border-collapse: collapse;
+}
+
+.manage-exams th,
+.manage-exams td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.manage-exams th {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .manage-exams .grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .manage-exams .md\:col-span-2 {
+    grid-column: auto;
+  }
+}
+
+/* Loading and Empty States */
+.manage-exams .loading-state,
+.manage-exams .empty-state {
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280;
+}
+
+/* Error Message */
+.error-message {
+  background-color: #fef2f2;
+  border-left: 4px solid #ef4444;
+  color: #b91c1c;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.375rem;
+}
+
+/* Success Message */
+.success-message {
+  background-color: #f0fdf4;
+  border-left: 4px solid #10b981;
+  color: #047857;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.375rem;
+}
